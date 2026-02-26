@@ -1,0 +1,4 @@
+# redirect legacy underscore folder to hyphen version
+RewriteEngine On
+RewriteCond %{REQUEST_URI} ^/login_auth/(.*)$ [NC]
+RewriteRule ^login_auth/(.*)$ /login-auth/$1 [L,R=302]
